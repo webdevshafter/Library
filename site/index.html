@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shafter Library homepage (Copy)</title>
+  <meta name="description" content="Shafter Library: books, classes, and computers. Free and open to everyone. A service of the City of Shafter, California.">
+  <meta name="theme-color" content="#1c3221">
+
+  <meta property="og:title" content="Shafter Library">
+  <meta property="og:description" content="Books, classes, and computers. Free and open to everyone.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/library-family-event-2.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700&family=Mulish:wght@400;600;700&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Utility bar -->
+  <div class="utility-bar">
+    <div class="container">
+      <span class="utility-bar__tagline">A service of the City of Shafter</span>
+      <ul class="utility-bar__hours">
+        <li>Downtown · <span class="open">Mon–Fri 8 AM – 7 PM</span></li>
+        <li>Gossamer · Hours coming soon</li>
+        <li>Scoutmobile · On the road</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Announcement -->
+  <div class="announcement" role="region" aria-label="Announcement">
+    <div class="container">
+      <span class="announcement__tag">Coming soon</span>
+      <span>Our new Gossamer Branch is on its way — watch here for the opening date.</span>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container">
+      <a class="site-header__logo" href="/" aria-label="Shafter Library home">
+        <img src="images/library-logo.png" alt="Shafter Library" width="102" height="60">
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a class="site-nav__link" href="#locations">Locations</a>
+        <a class="site-nav__link" href="#services">Services</a>
+        <a class="site-nav__link" href="#learning-center">Learning Center</a>
+        <a class="site-nav__link" href="https://www.shafterlearning.com/about-us" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->About</a>
+        <a class="btn btn--secondary btn--sm" href="https://shafter.librarycatalog.info/polaris/default.aspx?ctx=3.1033.0.0.3" target="_blank" rel="noopener">Search the Catalog</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero__image" src="images/library-family-event-2.jpg" alt="Families at a Shafter Library event" width="1400" height="1051" fetchpriority="high">
+      <div class="hero__scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__content">
+          <h1 class="hero__title" id="hero-title">Shafter Library</h1>
+          <p class="hero__lede">Books, classes, and computers. Free and open to everyone.</p>
+          <div class="hero__actions">
+            <a class="btn btn--secondary btn--lg" href="https://shafter.librarycatalog.info/polaris/default.aspx?ctx=3.1033.0.0.3" target="_blank" rel="noopener">Search the Catalog</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations -->
+    <section class="section section--locations container" id="locations" aria-labelledby="locations-title">
+      <div class="section-head">
+        <span class="eyebrow">Visit</span>
+        <h2 class="section-title" id="locations-title">Locations</h2>
+      </div>
+
+      <div class="card-grid card-grid--locations">
+
+        <article class="card location">
+          <img class="card__image" src="images/library-family-event-1.jpg" alt="Downtown Branch" width="1400" height="1046" loading="lazy">
+          <div class="location__body">
+            <div class="location__head">
+              <h3 class="location__name">Downtown Branch</h3>
+              <span class="pill" id="downtown-status" hidden></span>
+            </div>
+            <dl class="location__details">
+              <div><dt>Address</dt><dd>236 James Street<br>Shafter, CA 93263</dd></div>
+              <div><dt>Hours</dt><dd>Mon – Fri · 8 AM – 7 PM</dd></div>
+              <div><dt>Phone</dt><dd><a href="tel:+16617465055">(661) 746-5055</a></dd></div>
+              <div><dt>Also here</dt><dd>Learning Center classes</dd></div>
+            </dl>
+            <div class="location__actions">
+              <a class="more-link" href="https://maps.google.com/?q=236+James+St+Shafter+CA" target="_blank" rel="noopener">Directions ›</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card location">
+          <img class="card__image card__image--mural" src="images/greetings-mural.jpg" alt="Greetings from Shafter mural behind a bed of purple daisies" width="616" height="818" loading="lazy">
+          <div class="location__body">
+            <div class="location__head">
+              <h3 class="location__name">Gossamer Branch</h3>
+              <span class="pill pill--amber">Coming soon</span>
+            </div>
+            <dl class="location__details">
+              <div><dt>Address</dt><dd class="tba">To be announced</dd></div>
+              <div><dt>Hours</dt><dd class="tba">To be announced</dd></div>
+            </dl>
+          </div>
+        </article>
+
+        <article class="card location">
+          <img class="card__image" src="images/scoutmobile.jpg" alt="Library staff with book carts beside the Scoutmobile van" width="1000" height="752" loading="lazy">
+          <div class="location__body">
+            <div class="location__head">
+              <h3 class="location__name">Scoutmobile</h3>
+              <span class="pill pill--gold">On the road</span>
+            </div>
+            <dl class="location__details">
+              <div><dt>What</dt><dd>Our library on wheels — books and activities for neighborhoods, parks, and schools</dd></div>
+              <div><dt>Where</dt><dd>Stops change monthly</dd></div>
+            </dl>
+            <div class="location__actions">
+              <a class="more-link" href="https://www.shafterlearning.com/scoutmobile" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->See this month's stops ›</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--services container" id="services" aria-labelledby="services-title">
+      <div class="section-head section-head--split">
+        <div>
+          <span class="eyebrow">Services</span>
+          <h2 class="section-title" id="services-title">Library Services</h2>
+        </div>
+        <a class="more-link more-link--lg" href="https://www.shafterlearning.com/services-page" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->All services ›</a>
+      </div>
+
+      <div class="card-grid card-grid--services">
+
+        <a class="card service" href="https://shafterlearning.recdesk.com/Community/Home" target="_blank" rel="noopener">
+          <img class="card__image" src="images/library-family-event-1.jpg" alt="" width="1400" height="1046" loading="lazy">
+          <span class="service__body">
+            <span class="service__title">Learning Center Classes</span>
+            <span class="service__text">Year-round classes for ages 3 through adult, held at the Downtown Branch. Browse and register online.</span>
+            <span class="more-link">Browse classes ›</span>
+          </span>
+        </a>
+
+        <a class="card service" href="https://shafter.librarycatalog.info/polaris/default.aspx?ctx=3.1033.0.0.3" target="_blank" rel="noopener">
+          <img class="card__image" src="images/library-mural-shelves.jpg" alt="" width="1000" height="648" loading="lazy">
+          <span class="service__body">
+            <span class="service__title">Library</span>
+            <span class="service__text">A diverse collection of books and audiobooks for all ages. Search the catalog and place holds online.</span>
+            <span class="more-link">Search the catalog ›</span>
+          </span>
+        </a>
+
+        <a class="card service" href="https://www.shafterlearning.com/printing-computers" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->
+          <img class="card__image" src="images/library-spring-decor.jpg" alt="" width="1300" height="975" loading="lazy">
+          <span class="service__body">
+            <span class="service__title">Printing &amp; Computers</span>
+            <span class="service__text">Public Chromebooks, free Wi-Fi, and low-cost printing — no library card required.</span>
+            <span class="more-link">See details ›</span>
+          </span>
+        </a>
+
+        <a class="card service" href="https://www.shafterlearning.com/little-library" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->
+          <img class="card__image" src="images/little-library.jpg" alt="" width="800" height="600" loading="lazy">
+          <span class="service__body">
+            <span class="service__title">Little Libraries</span>
+            <span class="service__text">Take a book, leave a book. Free book boxes in parks and neighborhoods all over town.</span>
+            <span class="more-link">View the map ›</span>
+          </span>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- Our story -->
+    <section class="story" aria-labelledby="story-title">
+      <div class="container">
+        <div class="story__intro">
+          <span class="eyebrow">About</span>
+          <h2 class="story__title" id="story-title">Our History</h2>
+          <p class="story__text">The community kept the library open when it faced closure in 2020. A second branch is on the way.</p>
+          <a class="more-link" href="https://www.shafterlearning.com/about-us" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->More about us ›</a>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span class="timeline__year">2022</span>
+            <span class="timeline__text">Reopened downtown with the Learning Center and Bakersfield College on site.</span>
+          </li>
+          <li>
+            <span class="timeline__year">2023</span>
+            <span class="timeline__text">Honored with the Helen Putnam Award for Excellence from the League of California Cities.</span>
+          </li>
+          <li>
+            <span class="timeline__year">Next</span>
+            <span class="timeline__text">The Gossamer Branch brings the library closer to more of Shafter.</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Learning Center -->
+    <section class="section learning" id="learning-center" aria-labelledby="learning-title">
+      <div class="container">
+        <div class="learning__media">
+          <img class="learning__photo" src="images/learning-center-class.jpg" alt="Students giving a presentation in a Learning Center class" width="800" height="598" loading="lazy">
+          <div class="learning__badge">
+            <img src="images/learning-center-logo.png" alt="Shafter Learning Center" width="108" height="60" loading="lazy">
+          </div>
+        </div>
+        <div class="learning__content">
+          <span class="eyebrow">A library service · Downtown Branch</span>
+          <h2 class="section-title" id="learning-title">Learning Center</h2>
+          <p class="learning__text">Classes for all ages at the Downtown Branch, plus Bakersfield College classes and student services.</p>
+          <div class="learning__actions">
+            <a class="btn btn--primary btn--md" href="https://shafterlearning.recdesk.com/Community/Home" target="_blank" rel="noopener">Browse Classes</a>
+            <a class="btn btn--outline btn--md" href="https://www.shafterlearning.com/bakersfield-college" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->Bakersfield College</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Friends -->
+    <section class="friends container" aria-labelledby="friends-title">
+      <div class="friends__box">
+        <div class="friends__text">
+          <span class="eyebrow">Friends of the Shafter Library</span>
+          <h2 class="friends__title" id="friends-title">Friends Newsletter</h2>
+        </div>
+        <a class="btn btn--outline btn--md" href="https://www.shafterlearning.com/friends-newsletter" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->Read the Latest</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img class="logo" src="images/library-logo-white.png" alt="Shafter Library" width="123" height="72" loading="lazy">
+        <img class="seal" src="images/shafter-seal-white.png" alt="City of Shafter" width="47" height="48" loading="lazy">
+      </div>
+
+      <div class="footer__col footer__col--locations">
+        <h2 class="footer__heading">Locations</h2>
+        <p><strong>Downtown Branch</strong><br>236 James Street, Shafter<br>Mon–Fri · 8 AM – 7 PM<br><a href="tel:+16617465055">(661) 746-5055</a></p>
+        <p><strong>Gossamer Branch</strong><br>Address coming soon</p>
+        <a href="https://www.shafterlearning.com/scoutmobile" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away --><strong>Scoutmobile</strong> · This month's stops</a>
+      </div>
+
+      <nav class="footer__col" aria-labelledby="footer-library">
+        <h2 class="footer__heading" id="footer-library">Library</h2>
+        <ul>
+          <li><a href="https://shafter.librarycatalog.info/polaris/default.aspx?ctx=3.1033.0.0.3" target="_blank" rel="noopener">Catalog</a></li>
+          <li><a href="https://www.shafterlearning.com/printing-computers" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->Printing &amp; Computers</a></li>
+          <li><a href="https://www.shafterlearning.com/little-library" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->Little Libraries</a></li>
+          <li><a href="https://www.shafterlearning.com/about-us" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->About</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-labelledby="footer-learning">
+        <h2 class="footer__heading" id="footer-learning">Learning Center</h2>
+        <ul>
+          <li><a href="https://shafterlearning.recdesk.com/Community/Home" target="_blank" rel="noopener">Classes</a></li>
+          <li><a href="https://www.shafterlearning.com/bakersfield-college" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->Bakersfield College</a></li>
+          <li><a href="https://www.shafterlearning.com/friends-newsletter" target="_blank" rel="noopener"><!-- TODO: replace before launch; old site is going away -->Friends Newsletter</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer__col" aria-labelledby="footer-connect">
+        <h2 class="footer__heading" id="footer-connect">Connect</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/shafterlearningcenter/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="https://instagram.com/shafterlearningcenter" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://www.shafterca.gov" target="_blank" rel="noopener">City of Shafter</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container">
+        <span>© 2026 City of Shafter, California · Shafter Library</span>
+        <nav aria-label="Library policies">
+          <a href="#">Accessibility</a><!-- TODO: city accessibility statement page needed -->
+          <a href="policies/privacy-policy.pdf" target="_blank" rel="noopener">Privacy Policy</a>
+          <a href="policies/rules-of-conduct.pdf" target="_blank" rel="noopener">Rules of Conduct</a>
+          <a href="policies/library-fees-policy.pdf" target="_blank" rel="noopener">Fees Policy</a>
+          <a href="policies/collection-development-policy.pdf" target="_blank" rel="noopener">Collection Development</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/open-status.js" defer></script>
+
+</body>
+</html>

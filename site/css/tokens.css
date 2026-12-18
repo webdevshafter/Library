@@ -1,0 +1,95 @@
+/* ============================================================
+   City of Shafter — Design tokens
+   Brand colors from the Shafter Brand Standards Guide v1.0 (§1.4);
+   tints/shades derived for UI use.
+   Fonts: brand fonts are licensed (Avenir, Termina, ITC Souvenir).
+   This site loads the free Google Fonts substitutes
+   (Mulish for Avenir, Archivo for Termina). Swap in the licensed
+   webfonts for production if you have them.
+   ============================================================ */
+
+:root {
+  /* Brand */
+  --shafter-green: #36573b;
+  --shafter-gold:  #ab965f;
+  --shafter-amber: #e0a526;
+  --shafter-brick: #963821;
+  --shafter-teal:  #005776;
+
+  /* Green */
+  --green-50:  #eef3ef;
+  --green-100: #dce5de;
+  --green-200: #b9ccbe;
+  --green-300: #8fa893;
+  --green-400: #5f8067;
+  --green-500: #476b4e;
+  --green-600: #3c5f43;
+  --green-700: #36573b;
+  --green-800: #29452e;
+  --green-900: #1c3221;
+
+  /* Gold */
+  --gold-50:  #f7f3ea;
+  --gold-100: #efe7d3;
+  --gold-200: #e2d4b3;
+  --gold-300: #ccb888;
+  --gold-400: #bca471;
+  --gold-500: #ab965f;
+  --gold-600: #8f7c49;
+  --gold-700: #6f5f38;
+
+  /* Amber */
+  --amber-50:  #fdf5e1;
+  --amber-100: #f9e7bc;
+  --amber-200: #f2d288;
+  --amber-300: #edc264;
+  --amber-400: #e6b03f;
+  --amber-500: #e0a526;
+  --amber-600: #bf8916;
+  --amber-700: #916711;
+
+  /* Teal */
+  --teal-700: #005776;
+
+  /* Neutrals */
+  --ink:         #1b2a20;
+  --neutral-800: #34413a;
+  --neutral-700: #45514a;
+  --neutral-600: #5b665f;
+  --neutral-500: #6c766f;
+  --neutral-200: #e2e6e2;
+  --paper:       #faf9f5;
+  --white:       #ffffff;
+
+  /* Semantic */
+  --text-body:     var(--neutral-800);
+  --text-on-brand: #eef3ef;
+  --border-subtle: var(--neutral-200);
+  --border-brand:  var(--green-700);
+
+  /* Type */
+  --font-display: "ITC Souvenir", "Corben", Georgia, "Times New Roman", serif;
+  --font-label:   "Termina", "Archivo", Arial, "Helvetica Neue", sans-serif;
+  --font-body:    "Avenir", "Avenir Next", "Mulish", Arial, "Helvetica Neue", sans-serif;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+
+  /* Layout */
+  --radius-sm: 5px;
+  --radius-lg: 12px;
+  --radius-pill: 999px;
+  --container-xl: 1280px;
+
+  /* Effects */
+  --shadow-sm: 0 1px 3px rgba(27, 42, 32, 0.08), 0 1px 2px rgba(27, 42, 32, 0.06);
+  --shadow-card: 0 1px 3px rgba(27, 42, 32, 0.08);
+  --shadow-raised: 0 12px 28px rgba(27, 42, 32, 0.16);
+  --ring-focus: 0 0 0 2px var(--white);
+  --ease-standard: cubic-bezier(0.2, 0, 0.15, 1);
+  --dur-fast: 120ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0ms; }
+}
